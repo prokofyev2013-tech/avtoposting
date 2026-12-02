@@ -1,0 +1,1129 @@
+{
+  "name": "Автопостинг: психология (TG + VK)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Автопостинг: психология\n**Как пользоваться**\n1. В узле «Настройки» заполните ключи (ВСТАВЬТЕ_...).\n2. Нажмите «Execute workflow» и откройте форму (Test URL).\n3. Заполните тему и параметры, отправьте.\n4. Для постоянной ссылки на форму включите workflow (Active/Publish).\n\nДля проверки сначала выбирайте «Черновик мне в Telegram».",
+        "height": 260,
+        "width": 380
+      },
+      "id": "6f111368-4dce-4dd3-9ffb-267568c4ee4d",
+      "name": "Инструкция",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "formTitle": "Новый пост",
+        "formDescription": "Укажите тему и настройте стиль. Незаполненные параметры подставятся по умолчанию.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Тема поста",
+              "placeholder": "Например: тревога перед выходными",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Роль автора",
+              "placeholder": "По умолчанию: практикующий психолог"
+            },
+            {
+              "fieldLabel": "Тон",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Тёплый"
+                  },
+                  {
+                    "option": "Нейтральный"
+                  },
+                  {
+                    "option": "Экспертный"
+                  },
+                  {
+                    "option": "Разговорный"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Объём",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Короткая мысль (около 300 знаков)"
+                  },
+                  {
+                    "option": "Средний пост (800-1200 знаков)"
+                  },
+                  {
+                    "option": "Развёрнутый пост (1500-2000 знаков)"
+                  },
+                  {
+                    "option": "Подробный разбор (2000+ знаков)"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Академичность",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Простым языком, без терминов"
+                  },
+                  {
+                    "option": "Умеренно: термины с пояснениями"
+                  },
+                  {
+                    "option": "Академично: термины и отсылки к подходам"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Эмодзи",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Без эмодзи"
+                  },
+                  {
+                    "option": "Дозированно"
+                  },
+                  {
+                    "option": "Много"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Глубина и практика",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Теория и механизмы"
+                  },
+                  {
+                    "option": "Баланс теории и практики"
+                  },
+                  {
+                    "option": "Конкретные упражнения и техники"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Призыв к действию",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Без призыва"
+                  },
+                  {
+                    "option": "Вопрос к аудитории"
+                  },
+                  {
+                    "option": "Приглашение на консультацию"
+                  },
+                  {
+                    "option": "Мягкое «сохраните себе»"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Хештеги",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Без хештегов"
+                  },
+                  {
+                    "option": "3-5 по теме"
+                  },
+                  {
+                    "option": "5-8 по теме и рубрике"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Образец стиля (вставьте 1-3 своих поста)",
+              "fieldType": "textarea",
+              "placeholder": "Необязательно. Нейросеть перенимает манеру письма"
+            },
+            {
+              "fieldLabel": "Telegram-канал как образец (@username или ссылка)",
+              "placeholder": "Необязательно. Например: vk.com/psy_community"
+            },
+            {
+              "fieldLabel": "Дополнительные пожелания",
+              "fieldType": "textarea",
+              "placeholder": "Необязательно"
+            },
+            {
+              "fieldLabel": "Куда публиковать",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Telegram и VK"
+                  },
+                  {
+                    "option": "Только Telegram"
+                  },
+                  {
+                    "option": "Только VK"
+                  },
+                  {
+                    "option": "Черновик мне в Telegram"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Стиль иллюстрации",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Акварель"
+                  },
+                  {
+                    "option": "Минимализм"
+                  },
+                  {
+                    "option": "Тёплое фото"
+                  },
+                  {
+                    "option": "Пастель"
+                  },
+                  {
+                    "option": "Тушь и линия"
+                  },
+                  {
+                    "option": "Свет и камень"
+                  },
+                  {
+                    "option": "Эпик-фэнтези"
+                  },
+                  {
+                    "option": "Мистический свет"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "8f35cac6-9fdd-4af8-8a69-e7bc5271c078",
+      "name": "Форма поста",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        96,
+        336
+      ],
+      "webhookId": "a9781854-2178-4d28-bf9d-0c9d1e5d97d8"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "810623ca-0c62-45a8-a074-b5eee8fb6771",
+              "name": "LLM_URL",
+              "value": "https://openrouter.ai/api/v1/chat/completions",
+              "type": "string"
+            },
+            {
+              "id": "a9b40b28-e34a-4360-a255-1a51bad4e008",
+              "name": "LLM_KEY",
+              "value": "вставьте ключ",
+              "type": "string"
+            },
+            {
+              "id": "598211a2-d404-4fdb-a5d2-4ed1be98b599",
+              "name": "TEXT_MODEL",
+              "value": "deepseek/deepseek-v4-flash",
+              "type": "string"
+            },
+            {
+              "id": "4a90f6b0-4142-447f-869d-4b9f0f138790",
+              "name": "IMAGE_MODEL",
+              "value": "google/gemini-2.5-flash-image",
+              "type": "string"
+            },
+            {
+              "id": "e822fa53-13b7-4521-9765-486cd5d8b3dd",
+              "name": "IMAGE_STYLE",
+              "value": "high quality illustration",
+              "type": "string"
+            },
+            {
+              "id": "ea6f4a63-5bb9-4d9a-a91e-be9c1af17cac",
+              "name": "TG_TOKEN",
+              "value": "вставьте ключ",
+              "type": "string"
+            },
+            {
+              "id": "b4f22adc-0ee3-4aa3-b52d-110d485ab342",
+              "name": "TG_CHAT",
+              "value": "вставьте ид сообщества",
+              "type": "string"
+            },
+            {
+              "id": "e7bd554b-758f-464b-a2ad-90297a6a5a34",
+              "name": "TG_DRAFT_CHAT",
+              "value": "вставьте ид чата",
+              "type": "string"
+            },
+            {
+              "id": "f0125c4c-db18-4b97-8491-a8a3fa8e6fe9",
+              "name": "VK_TOKEN",
+              "value": "вставьте токен",
+              "type": "string"
+            },
+            {
+              "id": "af7a2064-2a87-46a8-a0ae-3ac1e2e6148c",
+              "name": "VK_GROUP_ID",
+              "value": "вставьте ид сообщества",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "813afe46-e134-4ff7-a1f7-facfb2ff5fe6",
+      "name": "Настройки",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        336,
+        336
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const L = {\"topic\": \"Тема поста\", \"role\": \"Роль автора\", \"tone\": \"Тон\", \"volume\": \"Объём\", \"academic\": \"Академичность\", \"emoji\": \"Эмодзи\", \"depth\": \"Глубина и практика\", \"cta\": \"Призыв к действию\", \"tags\": \"Хештеги\", \"target\": \"Куда публиковать\", \"style\": \"Стиль иллюстрации\", \"sample\": \"Образец стиля (вставьте 1-3 своих поста)\", \"tgchannel\": \"Telegram-канал как образец (@username или ссылка)\", \"extra\": \"Дополнительные пожелания\"};\nconst f = $input.first().json;\nconst val = (k, d = '') => (f[k] !== undefined && f[k] !== null && String(f[k]).trim() !== '') ? String(f[k]).trim() : d;\nconst need = (k) => { if (!val(k) || val(k).includes('ВСТАВЬТЕ')) throw new Error('Заполните поле ' + k + ' в узле «Настройки»'); };\n\nconst target = val(L.target, 'Telegram и VK');\nconst sendTg = target !== 'Только VK';\nconst sendVk = target === 'Telegram и VK' || target === 'Только VK';\nneed('LLM_KEY');\nif (sendTg) { need('TG_TOKEN'); need(target === 'Черновик мне в Telegram' ? 'TG_DRAFT_CHAT' : 'TG_CHAT'); }\nif (sendVk) { need('VK_GROUP_ID'); }\n\n// Стили иллюстраций. Ключи должны совпадать с вариантами в поле «Стиль иллюстрации» формы.\nconst STYLES = {\n  'Акварель': 'watercolor painting, wet-on-wet washes with soft bleeding edges, translucent layered color, visible paper grain, sage green, dusty blue and cream palette, gentle natural light, calm atmosphere',\n  'Минимализм': 'minimalist flat vector illustration, limited pastel palette, soft rounded shapes, lots of negative space, calm mood',\n  'Тёплое фото': 'soft cinematic photograph, warm natural light, shallow depth of field, muted colors, calm atmosphere',\n  'Пастель': 'soft chalk pastel drawing, powdery grainy texture, visible pastel strokes, muted dusty pink, lavender and peach palette, dreamy diffused light, cozy peaceful mood',\n  'Тушь и линия': 'delicate ink line illustration with a light watercolor wash, off-white paper texture, minimal details, quiet contemplative mood',\n  'Свет и камень': 'cinematic photorealistic render, ancient weathered stone covered in moss, overgrown ruins, golden volumetric light rays, floating glowing sparks, warm earthy tones, ultra detailed textures, serene mood',\n  'Эпик-фэнтези': 'epic surreal fantasy concept art, vast dramatic landscape, glowing golden light against deep purple and crimson, waterfalls and cliffs, volumetric clouds, cinematic composition, ultra detailed',\n  'Мистический свет': 'mystical visionary fantasy illustration, luminous translucent glow, sacred geometry and lotus motifs, golden light mixed with soft pink and blue, volumetric light rays and sparkles, majestic serene atmosphere, ultra detailed',\n};\nconst styleName = STYLES[val(L.style)] ? val(L.style) : 'Акварель';\nconst styleTail = STYLES[styleName] + ', no text, no letters, no logos';\n\n// Образец из публичного Telegram-канала (веб-превью t.me/s/...)\nlet tgSample = '', tgNote = '';\nconst g = val(L.tgchannel);\nif (g) {\n  const name = g.replace(/^https?:\\/\\/(t\\.me|telegram\\.me)\\//, '').replace(/^s\\//, '').replace(/^@/, '').split(/[?#\\/]/)[0];\n  try {\n    const html = String(await this.helpers.httpRequest({\n      method: 'GET', url: 'https://t.me/s/' + name, json: false,\n      headers: { 'User-Agent': 'Mozilla/5.0' },\n    }));\n    const clean = h => h.replace(/<br\\s*\\/?>/g, '\\n').replace(/<[^>]+>/g, '')\n      .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>')\n      .replace(/&quot;/g, '\"').replace(/&#0?39;/g, \"'\").replace(/&amp;/g, '&').trim();\n    const all = [...html.matchAll(/<div class=\"tgme_widget_message_text[^\"]*\"[^>]*>([\\s\\S]*?)<\\/div>/g)]\n      .map(m => clean(m[1]));\n    // берём самые длинные посты: короткие обычно анонсы и ссылки\n    let posts = all.filter(t => t.length > 500);\n    if (posts.length < 2) posts = all.filter(t => t.length > 250);\n    tgSample = posts.sort((a, b) => b.length - a.length).slice(0, 4)\n      .map(t => t.slice(0, 1800)).join('\\n-----\\n');\n    if (!tgSample) tgNote = 'В канале ' + name + ' не нашлось достаточно длинных постов (канал приватный, превью отключено или в ленте одни анонсы)';\n  } catch (e) { tgNote = 'Telegram: ' + e.message; }\n}\nconst pasted = val(L.sample);\nconst sample = [pasted, tgSample].filter(Boolean).join('\\n-----\\n');\nif (g && !tgSample && !pasted) throw new Error('Образец не получен. ' + tgNote);\nconst hasS = !!sample;\n\nconst tagsOpt = val(L.tags, 'Без хештегов');\nconst role = val(L.role, 'практикующий психолог');\n\n// Правило про эмодзи: если выбрано в форме, действует выбор; если пусто и есть образец, берём как в образце\nconst emojiRaw = val(L.emoji);\nconst emojiVal = emojiRaw.toLowerCase();\nlet emojiRule;\nif (!emojiRaw && hasS) {\n  emojiRule = 'столько же эмодзи и на тех же местах, как в образце; не добавляй больше, чем в образце';\n} else {\n  const ev = emojiRaw ? emojiVal : 'дозированно';\n  emojiRule = (ev.includes('без') || ev.includes('нет') || ev.includes('не нужн'))\n    ? 'не используй эмодзи вообще'\n    : (ev.includes('много') || ev.includes('обиль') || ev.includes('побольше') || ev.includes('щедр'))\n      ? 'используй эмодзи щедро: 2-4 в каждом абзаце, в начале каждого пункта списка вместо точки-маркера, в первой строке и в финальном вопросе; пост должен выглядеть живым и ярким, а не сухим'\n      : 'дозированно: в каждом абзаце ставь 1 эмодзи (максимум 2), подходящий по смыслу, в начале абзаца или в конце предложения; во всём посте должно быть не менее 3 эмодзи, пост без эмодзи недопустим';\n}\n\n// Значения полей: если поле пустое и есть образец, берём «как в образце», а не шаблонное значение\nconst tone = val(L.tone, hasS ? 'как в образце' : 'Тёплый');\nconst academic = val(L.academic, hasS ? 'как в образце, без лекционного тона и лишних терминов' : 'Умеренно: термины с пояснениями');\nconst volume = val(L.volume, hasS ? 'близко к длине образца, не больше 1500 знаков' : 'Средний пост (800-1200 знаков)');\nconst depth = val(L.depth, 'Баланс теории и практики');\nconst cta = val(L.cta, 'Без призыва');\n\n// Главный блок про стиль: ставится в начало промпта\nconst styleBlock = hasS\n  ? `ГЛАВНОЕ ТРЕБОВАНИЕ — СТИЛЬ. Ниже реальные посты автора. Пост должен быть неотличим от них по манере: разбивка текста на строки и абзацы, длина предложений, лицо (я / мы / безлично) и обращение (ты/вы), вопросы к читателю, разговорные обороты, юмор, маркеры списков, эмодзи, как пост начинается и заканчивается. Не пиши глаже, формальнее или «лекционнее», чем образец. Если параметры ниже или формат противоречат образцу, побеждает образец (кроме правил содержания). Перенимай только манеру (ритм, лицо, интонацию, оформление), а не содержание и не конструкцию. Запрещено: повторять фразы из образца длиннее трёх слов, использовать его фирменные зачины и связки (например «Признавайтесь», «И ведь самое интересное», «Кстати»), повторять порядок блоков образца, копировать его финал. Построй пост заново под свою тему: своё вступление, своя логика, свой финал.\\n<<<\\n${sample}\\n>>>\\n\\n`\n  : '';\n\nconst addressRule = hasS\n  ? 'Лицо, обращение к читателю, длину строк и начало поста бери из образца. Говори от того лица, что в образце (я или мы), не меняй его.'\n  : 'Обращение к читателю — на «вы». Начинай с цепляющего вступления, без долгих предисловий.';\nconst formatRule = hasS\n  ? 'Формат — обычный текст, без markdown и HTML (никаких **, #, <b>). Разбивку на строки и абзацы, пустые строки между ними и символ маркера списка делай точно как в образце.'\n  : 'Формат — обычный текст, без markdown и HTML (никаких **, #, <b>). Абзацы короткие, между ними пустая строка. Списки — через • или эмодзи-маркеры.';\n\nlet prompt = `Ты — ${role}. Пишешь пост для сообщества в соцсетях (Telegram и ВКонтакте), ведёшь его как автор и специалист, которому доверяют.\n\n${styleBlock}Тема поста: «${val(L.topic)}».\n\nПараметры поста:\n- Тон: ${tone}\n- Объём: ${volume}\n- Академичность: ${academic}\n- Эмодзи: ${emojiRule}\n- Глубина и практика: ${depth}\n- Призыв к действию в конце: ${cta}\n- Хештеги: ${tagsOpt}\n${addressRule}\n\nПравила содержания:\n- Не ставь диагнозы, не давай медицинских рекомендаций, не обещай результат.\n- Не ссылайся на конкретных авторов, исследования, цифры и источники, ничего не выдумывай.\n- Если тема связана с кризисными состояниями или тяжёлыми эмоциями, коротко и бережно напомни, что пост — поддержка, а не замена работы со специалистом. В остальных случаях без лишних дисклеймеров.\n- Без воды и штампов («Отличный вопрос!», «Надеюсь, это поможет», «Спасибо за внимание»). Без иероглифов. Без англицизмов, если есть привычное русское слово.\n- ${formatRule}\n- Объём соблюдай.\n- Не обещай того, чего нет в самом посте: никаких «подарка в конце письма», «практики внизу», «ссылки ниже», бонусов и вложений, если автор не просил об этом в дополнительных пожеланиях.`;\n\nif (val(L.extra)) prompt += `\\n\\nДополнительные пожелания автора: ${val(L.extra)}\\nЕсли среди пожеланий есть требования к изображению (цвета, тона, настроение, предметы, композиция), обязательно отрази их в image_prompt на английском, в описании сцены (например: light, airy, bright, pale tones). Для изображения они важнее общего стиля иллюстрации.`;\n\nconst notesHint = hasS\n  ? 'ЗАПОЛНИ ПЕРВЫМ и конкретно, по образцу: 1) как разбит текст (по строкам или абзацам, сколько слов в строке); 2) какой символ маркера списка; 3) лицо (я/мы/безлично) и ты/вы; 4) есть ли вопросы к читателю и какие; 5) где и сколько эмодзи; 6) как начинается и как заканчивается пост; 7) разговорные обороты и юмор. После этого пиши body строго по этим пунктам, но с новой конструкцией и без фраз образца'\n  : '2-3 предложения; можно оставить пустую строку';\n\nprompt += `\\n\\nВерни ТОЛЬКО JSON без пояснений и без обрамления в виде кода:\n{\"style_notes\": \"${notesHint}\", \"title\": \"короткий заголовок поста\", \"body\": \"текст поста без заголовка\", \"hashtags\": [\"#тег1\", \"#тег2\"], \"image_prompt\": \"промпт на английском для иллюстрации: одна конкретная узнаваемая сцена, образно передающая тему поста (главный предмет, место, время суток, освещение, настроение), например пустая скамейка у озера на рассвете или окно с дождём и чашкой чая; без людей крупным планом, допустима далёкая фигура со спины; без текста и надписей. В конце промпта добавь без изменений: ${styleTail}\"}\nЕсли хештеги не нужны, верни пустой массив.`;\n\nconst maxTokens = 16000;\n\nreturn [{ json: {\n  ...f, sample_used: hasS, tg_note: tgNote,\n  image_style: styleName, image_style_tail: styleTail,\n  send_tg: sendTg, send_vk: sendVk,\n  tg_chat: target === 'Черновик мне в Telegram' ? f.TG_DRAFT_CHAT : f.TG_CHAT,\n  draft: target === 'Черновик мне в Telegram',\n  text_body: { model: f.TEXT_MODEL, temperature: 0.8, max_tokens: maxTokens,\n    reasoning: { effort: 'low' },\n    messages: [{ role: 'user', content: prompt }] },\n}}];"
+      },
+      "id": "7ca1da8a-7538-432b-8119-f29518c5b56c",
+      "name": "Подготовка",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        576,
+        336
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.LLM_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $json.LLM_KEY }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ...$json.text_body, max_tokens: 16000, reasoning: { effort: \"low\" } }) }}",
+        "options": {
+          "proxy": "http://host.docker.internal:10809",
+          "timeout": 180000
+        }
+      },
+      "id": "0f44b6f9-e17a-4e5a-bccb-33b02d0ec7e4",
+      "name": "LLM: текст поста",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        816,
+        336
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const r = $input.first().json;\nconst p = $('Подготовка').first().json;\nlet c = r?.choices?.[0]?.message?.content;\nif (!c) throw new Error('Пустой ответ нейросети: ' + JSON.stringify(r).slice(0, 500));\nc = c.trim().replace(/^```(?:json)?/i, '').replace(/```$/, '').trim();\nlet d;\ntry { d = JSON.parse(c); } catch (e) { throw new Error('Не удалось разобрать JSON: ' + c.slice(0, 500)); }\nif (!d || !String(d.body || '').trim()) throw new Error('Модель вернула пустой JSON: ' + c.slice(0, 200));\nconst esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\nconst title = String(d.title || '').trim();\nconst body = String(d.body || '').trim();\nconst tags = (Array.isArray(d.hashtags) ? d.hashtags : []).map(t => String(t).trim()).filter(Boolean)\n  .map(t => t.startsWith('#') ? t : '#' + t.replace(/\\s+/g, '_')).join(' ');\n\nconst vk_text = [title, body, tags].filter(Boolean).join('\\n\\n');\nconst tg_html = [title ? '<b>' + esc(title) + '</b>' : '', esc(body), esc(tags)].filter(Boolean).join('\\n\\n');\n\nconst imgPrompt = `${p.IMAGE_STYLE}. No text, no letters, no words, no numbers, no watermarks anywhere in the image. Scene: ${d.image_prompt || title}`;\n\nreturn [{ json: { ...p, title, vk_text, tg_html, image_prompt: d.image_prompt || '',\n  image_body: { model: p.IMAGE_MODEL, modalities: ['image', 'text'],\n    messages: [{ role: 'user', content: imgPrompt }] } } }];"
+      },
+      "id": "a84ead77-3b5f-452f-a727-2cc2ea8cba53",
+      "name": "Разбор ответа",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1056,
+        336
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.LLM_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $json.LLM_KEY }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.image_body) }}",
+        "options": {
+          "proxy": "http://host.docker.internal:10809",
+          "timeout": 180000
+        }
+      },
+      "id": "acd50a82-71a7-4207-8d72-823c2b3818c0",
+      "name": "LLM: картинка",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1296,
+        336
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const r = $input.first().json;\nconst p = $('Разбор ответа').first().json;\nconst url = r?.choices?.[0]?.message?.images?.[0]?.image_url?.url;\nif (!url) throw new Error('Модель не вернула картинку: ' + JSON.stringify(r).slice(0, 600));\nconst m = url.match(/^data:(.+?);base64,(.+)$/s);\nif (!m) throw new Error('Неожиданный формат картинки');\nconst ext = (m[1].split('/')[1] || 'png').replace('jpeg', 'jpg');\nconst data = await this.helpers.prepareBinaryData(Buffer.from(m[2], 'base64'), 'post.' + ext, m[1]);\n\n// Адрес загрузки фото во ВК. Если ВК отвечает ошибкой (например, Flood control),\n// воркфлоу не падает: Telegram получает пост как обычно, а ветка ВК пропускается.\nlet upload_url = '';\nlet vk_error = '';\nlet send_vk = p.send_vk;\nconst tok = $('VK: токен').first().json.VK_ACCESS_TOKEN;\nif (p.send_vk) {\n  for (let attempt = 1; attempt <= 3; attempt++) {\n    try {\n      const u = await this.helpers.httpRequest({\n        method: 'GET', url: 'https://api.vk.com/method/photos.getWallUploadServer', json: true,\n        qs: { group_id: p.VK_GROUP_ID, access_token: tok, v: '5.199' },\n      });\n      if (u.error) {\n        vk_error = 'VK getWallUploadServer: ' + u.error.error_msg + ' (код ' + u.error.error_code + ') длина токена: ' + String(tok || '').length;\n        // 6 — слишком много запросов в секунду, 9 — Flood control: ждём и пробуем ещё раз\n        if ((u.error.error_code === 6 || u.error.error_code === 9) && attempt < 3) {\n          await new Promise(res => setTimeout(res, 3000 * attempt));\n          continue;\n        }\n        break;\n      }\n      upload_url = u.response.upload_url;\n      vk_error = '';\n      break;\n    } catch (e) {\n      vk_error = 'VK getWallUploadServer: ' + e.message;\n      if (attempt < 3) {\n        await new Promise(res => setTimeout(res, 3000 * attempt));\n        continue;\n      }\n    }\n  }\n  if (!upload_url) send_vk = false;\n}\nreturn [{ json: { ...p, upload_url, send_vk, vk_error }, binary: { data } }];"
+      },
+      "id": "dd85278a-b3e0-4862-a365-3f540f722869",
+      "name": "Картинка в файл",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1536,
+        336
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "4d17a4e9-efb9-4969-b37e-86d24df716ed",
+              "leftValue": "={{ $json.send_tg }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a66b0efb-f9e3-4254-89ef-ec3cd4d02f6b",
+      "name": "Отправлять в Telegram?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1776,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "325ff590-dfc3-49b2-bed6-5df44c419d04",
+              "leftValue": "={{ $json.send_vk }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "038956d4-6689-4792-82f3-096a69f81ae2",
+      "name": "Отправлять в VK?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1616,
+        592
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.telegram.org/bot{{ $json.TG_TOKEN }}/sendPhoto",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "chat_id",
+              "value": "={{ $json.tg_chat }}"
+            },
+            {
+              "name": "parse_mode",
+              "value": "HTML"
+            },
+            {
+              "name": "caption",
+              "value": "={{ $json.tg_html.length <= 1024 ? $json.tg_html : '' }}"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "photo",
+              "inputDataFieldName": "data"
+            }
+          ]
+        },
+        "options": {
+          "proxy": "http://host.docker.internal:10809",
+          "timeout": 180000
+        }
+      },
+      "id": "12c8b232-cdbc-4667-9547-92eca984348b",
+      "name": "TG: фото",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2016,
+        208
+      ],
+      "retryOnFail": true,
+      "waitBetweenTries": 2000
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "1c8fa57f-e50e-444f-9cba-25c58a5f5bfa",
+              "leftValue": "={{ $('Картинка в файл').first().json.tg_html.length > 1024 }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "0cc7e503-9c3d-4a51-aa31-f341280b814c",
+      "name": "Текст длиннее 1024?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2256,
+        208
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.telegram.org/bot{{ $('Картинка в файл').first().json.TG_TOKEN }}/sendMessage",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({chat_id: $('Картинка в файл').first().json.tg_chat, text: $('Картинка в файл').first().json.tg_html, parse_mode: 'HTML', disable_web_page_preview: true}) }}",
+        "options": {
+          "proxy": "http://host.docker.internal:10809",
+          "timeout": 180000
+        }
+      },
+      "id": "1ef78d42-2933-448b-a9f8-4ed42cb4935d",
+      "name": "TG: текст",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2496,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.upload_url }}",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "photo",
+              "inputDataFieldName": "data"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 180000
+        }
+      },
+      "id": "a378b4b1-b951-48b8-ab4b-e17763d64f9f",
+      "name": "VK: загрузка фото",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1872,
+        496
+      ],
+      "retryOnFail": true,
+      "waitBetweenTries": 2000
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.vk.com/method/photos.saveWallPhoto",
+        "sendBody": true,
+        "contentType": "form-urlencoded",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "group_id",
+              "value": "={{ $('Картинка в файл').first().json.VK_GROUP_ID }}"
+            },
+            {
+              "name": "photo",
+              "value": "={{ $json.photo }}"
+            },
+            {
+              "name": "server",
+              "value": "={{ $json.server }}"
+            },
+            {
+              "name": "hash",
+              "value": "={{ $json.hash }}"
+            },
+            {
+              "name": "access_token",
+              "value": "={{ $('VK: токен').first().json.VK_ACCESS_TOKEN }}"
+            },
+            {
+              "name": "v",
+              "value": "5.199"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 180000
+        }
+      },
+      "id": "a3036fd7-9361-40b7-9e58-0a00a7e5d84c",
+      "name": "VK: сохранение фото",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2256,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.vk.com/method/wall.post",
+        "sendBody": true,
+        "contentType": "form-urlencoded",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "owner_id",
+              "value": "={{ '-' + $('Картинка в файл').first().json.VK_GROUP_ID }}"
+            },
+            {
+              "name": "from_group",
+              "value": "1"
+            },
+            {
+              "name": "message",
+              "value": "={{ $('Картинка в файл').first().json.vk_text }}"
+            },
+            {
+              "name": "attachments",
+              "value": "={{ 'photo' + $json.response[0].owner_id + '_' + $json.response[0].id }}"
+            },
+            {
+              "name": "access_token",
+              "value": "={{ $('VK: токен').first().json.VK_ACCESS_TOKEN }}"
+            },
+            {
+              "name": "v",
+              "value": "5.199"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 180000
+        }
+      },
+      "id": "7b20130f-4d68-4fa8-9bca-69898cf7c649",
+      "name": "VK: публикация",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2496,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const r = $input.first().json;\nif (!r.photo || r.photo === '[]') throw new Error('VK вернул пустое фото при загрузке: ' + JSON.stringify(r).slice(0, 300));\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2064,
+        480
+      ],
+      "id": "027ee270-77a3-45e6-95cb-efa88566a588",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/home/node/.n8n-files/vk_tokens.json",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        160,
+        624
+      ],
+      "id": "b7384f0a-4acd-4ca0-9ed0-7e014efdfe33",
+      "name": "токены чтения"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "bb0b1cf8-c844-4d68-8581-5dace305ce09",
+              "leftValue": "={{ $json.needs_refresh }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        608,
+        624
+      ],
+      "id": "37556daf-1911-41c2-b1b9-f4771f803bad",
+      "name": "Нужно обновить?"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://id.vk.ru/oauth2/auth",
+        "sendBody": true,
+        "contentType": "form-urlencoded",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "grant_type",
+              "value": "refresh_token"
+            },
+            {
+              "name": "refresh_token",
+              "value": "={{ $json.refresh_token }}"
+            },
+            {
+              "name": "client_id",
+              "value": "54685384"
+            },
+            {
+              "name": "device_id",
+              "value": "={{ $json.device_id }}"
+            },
+            {
+              "name": "state",
+              "value": "abc123"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        832,
+        528
+      ],
+      "id": "7fcda97b-f025-44aa-96ad-9d7379f7034f",
+      "name": "Токен обовления"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "/home/node/.n8n-files/vk_tokens.json",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        1280,
+        624
+      ],
+      "id": "1f11b7cd-31cd-4f7c-808b-6e54e0bd50f4",
+      "name": "токены записать"
+    },
+    {
+      "parameters": {
+        "jsCode": "const buf = await this.helpers.getBinaryDataBuffer(0, 'data');\nconst t = JSON.parse(buf.toString('utf8').replace(/^\\uFEFF/, ''));\nconst age = t.refreshed_at ? (Date.now() - new Date(t.refreshed_at).getTime()) / 60000 : 9999;\nreturn [{ json: { ...t, needs_refresh: age > 50 } }];;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        384,
+        624
+      ],
+      "id": "d9dcf754-1bd6-4c1d-9034-e5bd888698df",
+      "name": "Токены: разбор"
+    },
+    {
+      "parameters": {
+        "jsCode": "const old = $('Токены: разбор').first().json;\nconst r = $input.first().json;\nif (!r.access_token || !r.refresh_token) {\n  throw new Error('VK не вернул токены: ' + JSON.stringify({ error: r.error, description: r.error_description }));\n}\nconst t = { ...old, access_token: r.access_token, refresh_token: r.refresh_token, refreshed_at: new Date().toISOString() };\ndelete t.needs_refresh;\nconst bin = await this.helpers.prepareBinaryData(Buffer.from(JSON.stringify(t, null, 2), 'utf8'), 'vk_tokens.json', 'application/json');\nreturn [{ json: t, binary: { data: bin } }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1056,
+        528
+      ],
+      "id": "8646b029-c0da-4818-b49e-cb974f75315c",
+      "name": "Токены: собрать"
+    },
+    {
+      "parameters": {
+        "jsCode": "const form = $('Форма поста').first().json;\nlet t;\ntry { t = $('Токены: собрать').first().json; } catch (e) { t = $('Токены: разбор').first().json; }\nreturn [{ json: { ...form, VK_ACCESS_TOKEN: t.access_token } }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1456,
+        784
+      ],
+      "id": "4dc6ce0c-b4a3-45d1-8066-3a437471042b",
+      "name": "VK: токен"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Форма поста": {
+      "main": [
+        [
+          {
+            "node": "токены чтения",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Настройки": {
+      "main": [
+        [
+          {
+            "node": "Подготовка",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Подготовка": {
+      "main": [
+        [
+          {
+            "node": "LLM: текст поста",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "LLM: текст поста": {
+      "main": [
+        [
+          {
+            "node": "Разбор ответа",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Разбор ответа": {
+      "main": [
+        [
+          {
+            "node": "LLM: картинка",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "LLM: картинка": {
+      "main": [
+        [
+          {
+            "node": "Картинка в файл",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Картинка в файл": {
+      "main": [
+        [
+          {
+            "node": "Отправлять в Telegram?",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Отправлять в VK?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Отправлять в Telegram?": {
+      "main": [
+        [
+          {
+            "node": "TG: фото",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "TG: фото": {
+      "main": [
+        [
+          {
+            "node": "Текст длиннее 1024?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Текст длиннее 1024?": {
+      "main": [
+        [
+          {
+            "node": "TG: текст",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Отправлять в VK?": {
+      "main": [
+        [
+          {
+            "node": "VK: загрузка фото",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "VK: загрузка фото": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "VK: сохранение фото": {
+      "main": [
+        [
+          {
+            "node": "VK: публикация",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "VK: сохранение фото",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "токены чтения": {
+      "main": [
+        [
+          {
+            "node": "Токены: разбор",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Нужно обновить?": {
+      "main": [
+        [
+          {
+            "node": "Токен обовления",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "VK: токен",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Токен обовления": {
+      "main": [
+        [
+          {
+            "node": "Токены: собрать",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "токены записать": {
+      "main": [
+        [
+          {
+            "node": "VK: токен",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Токены: разбор": {
+      "main": [
+        [
+          {
+            "node": "Нужно обновить?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Токены: собрать": {
+      "main": [
+        [
+          {
+            "node": "токены записать",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "VK: токен": {
+      "main": [
+        [
+          {
+            "node": "Настройки",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "d9525ae0-a674-4dc6-b803-28b69a300bd2",
+  "meta": {
+    "instanceId": "6588d2dc72989828ef1a44acdfd462acd7ca4f071ac92c70cdaa942ad5361d08"
+  },
+  "nodeGroups": [],
+  "id": "mRLJtL4iFc70sAsz",
+  "tags": []
+}

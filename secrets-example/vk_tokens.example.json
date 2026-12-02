@@ -1,0 +1,11 @@
+{
+  "access_token": "ВСТАВЬТЕ_ТОКЕН",
+  "refresh_token": "ВСТАВЬТЕ_REFRESH_ТОКЕН",
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "user_id": 0,
+  "scope": "photos wall vkid.personal_info",
+  "state": "abc123",
+  "device_id": "ВСТАВЬТЕ_DEVICE_ID",
+  "refreshed_at": "2026-01-01T00:00:00.000Z"
+}
