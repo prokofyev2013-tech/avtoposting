@@ -1,0 +1,13 @@
+# Токены и ключи — никогда не коммитить
+vk_tokens.json
+vk_tokens*.json
+!secrets-example/vk_tokens.example.json
+pkce.json
+*.backup*
+.env
+secrets/
+n8n-secrets/
+
+# Выгрузки воркфлоу с ключами (в репозиторий кладётся только очищенный файл workflow/avtoposting.json)
+workflow/*raw*.json
+workflow/*with-keys*.json
